@@ -43,3 +43,7 @@ Arquivos gerados em `outputs/`:
 
 - `sample_means_summary.csv` — resumo por tamanho de amostra;
 - `hist_n_1.png`, `hist_n_2.png`, `hist_n_10.png`, `hist_n_25.png`, `hist_n_100.png` — histogramas.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
